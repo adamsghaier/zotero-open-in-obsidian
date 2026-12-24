@@ -11,6 +11,17 @@
               "strict_min_version": "8.0"
             }
           }
+        },
+        {
+          "version": "1.2.0",
+          "update_link": "https://github.com/adamsghaier/zotero-open-in-obsidian/releases/download/v1.2.0/open-in-obsidian.xpi",
+          "update_hash": "sha256:c80ca3d8196fddf61ef44846343050227c31b29a966ec97198e73ee7e9280366",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "8.0",
+              "strict_max_version": "11.*"
+            }
+          }
         }
       ]
     }
