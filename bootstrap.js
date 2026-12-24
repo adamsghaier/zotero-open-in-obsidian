@@ -179,11 +179,12 @@ function onMainWindowUnload({ window }) {
   window.document.querySelector(`link[href="${FTL}"]`)?.remove();
 }
 
-function startup({ id }) {
+function startup({ id, rootURI }) {
   if (!Zotero.MenuManager) {
     log("Zotero.MenuManager not found; doing nothing");
     return;
   }
+  // The icon uses context-fill, so Zotero colours it like its own (light, dark, hover).
   menuID = Zotero.MenuManager.registerMenu({
     menuID: "open-in-obsidian",
     pluginID: id,
@@ -191,6 +192,7 @@ function startup({ id }) {
     menus: [{
       menuType: "menuitem",
       l10nID: "open-in-obsidian-menuitem",
+      icon: rootURI + "icons/open-in-obsidian.svg",
       l10nArgs: '{"found": "yes"}',
       onShowing: (event, context) => {
         let citekey = null, found = false;

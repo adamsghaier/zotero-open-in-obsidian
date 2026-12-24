@@ -16,7 +16,7 @@ plugin gives it by default.
 - Read-only. It never writes into your vault, and it only opens notes that exist.
 
 Needs Better BibTeX (for the citekey) and Obsidian installed on the same computer.
-Works on macOS, Windows and Linux. Zotero 8–10.
+Works on macOS, Windows and Linux. Zotero 8–11.
 
 ## Already-open notes: the companion Obsidian plugin
 
